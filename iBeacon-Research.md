@@ -1,5 +1,4 @@
 # IBeacon location research
-=========================
 
 Links and notes for ibeacon indoor location
 
